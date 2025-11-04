@@ -19,7 +19,7 @@ int main() {
 
         printf("Nome: ");
         fgets(mapa[i].nome, sizeof(mapa[i].nome), stdin);
-        mapa[i].nome[strcspn(mapa[i].nome, "\n")] = '\0'; // remove \n
+        mapa[i].nome[strcspn(mapa[i].nome, "\n")] = '\0'; 
 
         printf("Cor do exercito: ");
         fgets(mapa[i].corExercito, sizeof(mapa[i].corExercito), stdin);
@@ -27,7 +27,7 @@ int main() {
 
         printf("Numero de tropas: ");
         scanf("%d", &mapa[i].tropas);
-        getchar(); // limpa o buffer do ENTER
+        getchar();
 
         printf("\n");
     }
